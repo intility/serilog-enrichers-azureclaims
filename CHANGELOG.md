@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.13](https://github.com/intility/serilog-enrichers-azureclaims/compare/v1.2.12...v1.2.13) (2026-11-30)
+
+
+### Bug Fixes
+
+* Bump the minor-patch-updates group with 4 updates ([10f1dd6](https://github.com/intility/serilog-enrichers-azureclaims/commit/10f1dd6370d885d6b9e9e65c13e5beb3e860eb1f))
+
 ## [1.2.12](https://github.com/intility/serilog-enrichers-azureclaims/compare/v1.2.11...v1.2.12) (2026-10-30)
 
 
